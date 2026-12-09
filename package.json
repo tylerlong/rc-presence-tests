@@ -7,10 +7,11 @@
 	},
 	"scripts": {
 		"start": "node index.ts",
-		"check": "tsc --noEmit --strict index.ts && biome check ."
+		"check": "tsc && biome check ."
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10",
+		"@types/node": "^22.20.7",
 		"typescript": "^7.0.2"
 	},
 	"dependencies": {
