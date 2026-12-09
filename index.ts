@@ -13,6 +13,8 @@ const rc = new RingCentral({
 
 await rc.authorize({ jwt });
 
-console.log(rc.token?.access_token);
+const r = await rc.restapi().account().extension().presence().get();
+
+console.log(JSON.stringify(r, null, 2));
 
 await rc.revoke();
