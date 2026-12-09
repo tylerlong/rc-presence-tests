@@ -1,0 +1,15 @@
+{
+	"name": "rc-presence-tests",
+	"private": true,
+	"engines": {
+		"node": ">=22.18.0"
+	},
+	"scripts": {
+		"start": "node index.ts",
+		"check": "tsc --noEmit --strict index.ts && biome check ."
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.10",
+		"typescript": "^7.0.2"
+	}
+}
