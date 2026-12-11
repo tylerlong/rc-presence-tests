@@ -13,6 +13,10 @@ const rc = new RingCentral({
 
 await rc.authorize({ jwt });
 
+// await rc.restapi().account().extension().presence().put({
+// 	userStatus: "Available",
+// });
+
 const r = await rc.restapi().account().extension().presence().get();
 
 console.log(JSON.stringify(r, null, 2));
